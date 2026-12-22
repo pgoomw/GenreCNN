@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/audio.py
+!/dataset.py
+!/model.py
+!/predict.py
+!/prepare.py
+!/train.py
+!/evaluate.py
+!/best.pt
+!/tracks.csv
